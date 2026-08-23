@@ -28,7 +28,19 @@ UI implementation and frontend development, including layout direction, responsi
 
 ### Mobile
 
-`screenshots/mobile.png` will be added after the final Chrome device check.
+![NorthNest Realty mobile view](screenshots/mobile.png)
+
+## Quality checks
+
+Chrome responsive checks were completed at 390 × 844, 375 × 667, 768 × 1024 and 1440 × 900. The final Lighthouse mobile audit scored:
+
+- Performance: 98
+- Accessibility: 97
+- Best Practices: 100
+- SEO: 100
+- Largest Contentful Paint: 2.3 s
+- Cumulative Layout Shift: 0
+- Total Blocking Time: 0 ms
 
 ## Features
 
@@ -77,6 +89,7 @@ northnest-realty/
 │   ├── calgary.jpg
 │   ├── favicon.png
 │   ├── hero.jpg
+│   ├── hero-mobile.jpg
 │   ├── principles.jpg
 │   ├── property-1.jpg
 │   ├── property-2.jpg
